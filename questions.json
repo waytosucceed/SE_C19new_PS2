@@ -1,0 +1,369 @@
+{
+  "heading": "SE6_Rounding Off Whole and Decimal Numbers",
+  "topics": [
+    {
+      "heading": "Rounding Off Whole and Decimal Numbers",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is 5,768 rounded to the nearest ten?"],
+    "options": [
+      { "text": "5,760" },
+      { "text": "5,770" },
+      { "text": "5,780" },
+      { "text": "5,790" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["What is 3,154 rounded to the nearest hundred?"],
+    "options": [
+      { "text": "3,100" },
+      { "text": "3,150" },
+      { "text": "3,200" },
+      { "text": "3,300" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["What is 9,432 rounded to the nearest thousand?"],
+    "options": [
+      { "text": "9,000" },
+      { "text": "9,400" },
+      { "text": "9,500" },
+      { "text": "10,000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Zoe and Ryan have rounded to two decimal places.",
+      "<br>Zoe’s working out: 5.678 → 5.68",
+      "<br>Ryan’s working out: 5.678 → 5.67",
+      "<br>Who is incorrect? What mistake did they make?"
+    ],
+    "options": [
+      { "text": "Zoe is incorrect. She rounded up when she should’ve rounded down." },
+      { "text": "Ryan is incorrect. He rounded down when he should’ve rounded up." },
+      { "text": "Both are correct. The number is between both values." },
+      { "text": "Both are incorrect. The number should be 5.66." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Round 3.14159 to the nearest thousandth."],
+    "options": [
+      { "text": "3.141" },
+      { "text": "3.142" },
+      { "text": "3.14" },
+      { "text": "3.1416" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Round 67.45 to the nearest integer."],
+    "options": [
+      { "text": "67" },
+      { "text": "68" },
+      { "text": "70" },
+      { "text": "65" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Round 8.736 to the nearest hundredth."],
+    "options": [
+      { "text": "8.74" },
+      { "text": "8.76" },
+      { "text": "8.70" },
+      { "text": "8.80" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Round 5.98765 to the nearest thousandth."],
+    "options": [
+      { "text": "5.987" },
+      { "text": "5.988" },
+      { "text": "5.98" },
+      { "text": "5.99" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Round 0.786 to the nearest tenth."],
+    "options": [
+      { "text": "0.7" },
+      { "text": "0.78" },
+      { "text": "0.79" },
+      { "text": "0.8" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["Nisha rounded a number to 3.1. Which of these could be the original number?"],
+    "options": [
+      { "text": "3.04" },
+      { "text": "3.16" },
+      { "text": "3.05" },
+      { "text": "3.00" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Leo divided 95.47 by 4. He said the answer rounded to the nearest hundredth is 23.87. Is Leo correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "Cannot say" },
+      { "text": "Both" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A book costs $124.60. Arjun says a 20% discount is $24.92, while Zara says it is $24.91. Who is correct?"
+    ],
+    "options": [
+      { "text": "Arjun" },
+      { "text": "Zara" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "245.78 × 6 = 1,474.68. Sam says the product rounded to the nearest whole number is 1,474. Is he correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "Cannot tell" },
+      { "text": "None" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A lab report shows a rounded value of 0.052. Which of these could be the actual value?"
+    ],
+    "options": [
+      { "text": "0.0514" },
+      { "text": "0.0518" },
+      { "text": "0.0529" },
+      { "text": "0.0531" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A runner’s time was rounded to 18.7 seconds. Which value must have been the actual time?"
+    ],
+    "options": [
+      { "text": "18.64" },
+      { "text": "18.76" },
+      { "text": "18.74" },
+      { "text": "18.79" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": ["If a and b are both rounded up, then the approximate answer to:<br> a × b will be:"],
+    "options": [
+      { "text": "Larger" },
+      { "text": "Smaller" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": ["A store has 2,768 pencils in stock. They sell 1,389 pencils. About how many are left? (Round to nearest hundred)"],
+    "options": [
+      { "text": "1,000" },
+      { "text": "1,200" },
+      { "text": "1,400" },
+      { "text": "1,500" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": ["What is the estimated product of 53 × 68? Round both numbers to the nearest ten."],
+    "options": [
+      { "text": "2,500" },
+      { "text": "3,000" },
+      { "text": "3,500" },
+      { "text": "4,000" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": ["A store sells 345 packs of juice every day. About how many packs are sold in 29 days?"],
+    "options": [
+      { "text": "10,000" },
+      { "text": "12,000" },
+      { "text": "10,500" },
+      { "text": "12,500" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["A farmer collects 768 oranges from each tree. He has 94 trees. Estimate the total number of oranges he collects."],
+    "options": [
+      { "text": "60,000" },
+      { "text": "65,000" },
+      { "text": "72,000" },
+      { "text": "75,000" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": ["A bakery has 4,175 cookies to pack. Each box holds about 5 cookies. Estimate how many boxes they will need."],
+    "options": [
+      { "text": "700" },
+      { "text": "800" },
+      { "text": "1,000" },
+      { "text": "900" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "Maya bought 4 books priced at $6.45, $7.80, $9.25, and $5.60.",
+      "<br>She wants to estimate the total cost at checkout by rounding each price to the nearest whole number.",
+      "<br>What is the best estimate of the total cost?"
+    ],
+    "options": [
+      { "text": "$29" },
+      { "text": "$30" },
+      { "text": "$32" },
+      { "text": "$34" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": ["A sandwich shop uses 3.75 lbs of turkey and 2.20 lbs of ham in a day.<br> Estimate the total weight of meat used, rounding each weight to the nearest whole number."],
+    "options": [
+      { "text": "5 lbs" },
+      { "text": "6 lbs" },
+      { "text": "7 lbs" },
+      { "text": "8 lbs" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": ["A gym charges $27.45 per month. Another gym charges $32.60 per month. <br>Estimate how much cheaper the first gym is, by rounding both prices to the nearest whole number."],
+    "options": [
+      { "text": "$4" },
+      { "text": "$5" },
+      { "text": "$6" },
+      { "text": "$7" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": ["A baker has 45.4 kg of flour and wants to split it evenly into 5 sacks. Estimate how much flour will go into each sack by rounding the total to the nearest whole number first."],
+    "options": [
+      { "text": "7 kg" },
+      { "text": "8 kg" },
+      { "text": "9 kg" },
+      { "text": "10 kg" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 26,
+    "question": [
+      "Ravi has 28.48 liters of juice and wants to pour it equally into 5 bottles. Estimate how much juice goes in each bottle, rounding the total to the nearest whole number first."
+    ],
+    "options": [
+      { "text": "5 liters" },
+      { "text": "5.6 liters" },
+      { "text": "6 liters" },
+      { "text": "6.5 liters" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 27,
+    "question": [
+      "Emma buys 3 cupcakes priced at $2.68, $3.44, and $4.77. She estimates the total cost by rounding each to the nearest tenth. What is the estimated amount?"
+    ],
+    "options": [
+      { "text": "$10.9" },
+      { "text": "$11.0" },
+      { "text": "$11.1" },
+      { "text": "$11.2" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 28,
+    "question": [
+      "Liam’s two race times were 19.842 minutes and 18.376 minutes. Estimate how much faster the second run was, rounding both to the nearest hundredth."
+    ],
+    "options": [
+      { "text": "1.46 min" },
+      { "text": "1.47 min" },
+      { "text": "1.45 min" },
+      { "text": "1.48 min" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 29,
+    "question": [
+      "A detergent bottle contains 1.87 liters, and Nora uses 4.6 bottles. Estimate the total detergent used by rounding each to the nearest tenth."
+    ],
+    "options": [
+      { "text": "8.4 L" },
+      { "text": "8.5 L" },
+      { "text": "8.6 L" },
+      { "text": "8.7 L" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 30,
+    "question": [
+      "A tank has 15.046 liters of oil. Each engine cycle uses 4.298 liters. Estimate how many cycles the oil can support (rounding values to the nearest hundredth)."
+    ],
+    "options": [
+      { "text": "3" },
+      { "text": "3.5" },
+      { "text": "4" },
+      { "text": "4.5" }
+    ],
+    "answer": 1
+  }
+
+]
+
+    }
+  ]
+}
